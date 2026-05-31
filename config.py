@@ -1,18 +1,18 @@
 import os
 
 class Config(object):
-    BOT_TOKEN = os.environ.get("BOT_TOKEN", "YOUR_BOT_TOKEN_HERE")
+    BOT_TOKEN = os.environ.get("BOT_TOKEN", "8627978661:AAEn13qX-4qyX0kCCdvjIhepSRwsl4xj66w")
     DB_NAME = os.environ.get("DB_NAME", "classplus_bot")
-    API_ID = os.environ.get("API_ID", "YOUR_API_ID")
-    API_HASH = os.environ.get("API_HASH", "YOUR_API_HASH")
-    DB_URL = os.environ.get("DB_URL", "mongodb+srv://amanraj8241245_db_user:l5ZdFFk0yuQckD5M@cluster0.4uxpbyq.mongodb.net/?appName=Cluster0")
+    API_ID = os.environ.get("API_ID", "34422904")
+    API_HASH = os.environ.get("API_HASH", "7e0002469784f47fc08a6b3d93d7ebed")
+    DB_URL = os.environ.get("DB_URL", "mongodb+srv://adarshppandey937:uIoPcln9vXQBF0vP@cluster0.o9mn6hb.mongodb.net/?")
     LOG_CHANNEL = os.environ.get("LOG_CHANNEL", "-100XXXXXXXXXX")
     USERLINK = os.environ.get("USERLINK", "https://t.me/YourChannel")
     TUTORIAL_VIDEO = os.environ.get("TUTORIAL_VIDEO", "https://t.me/YourChannel")
 
     # ─── Owner & Admin ──────────────────────────────────────────────────────
     # Owner — hardcoded, always has full access
-    OWNER_ID = 8532700793
+    OWNER_ID = 5349573682
 
     # Extra admins from env (comma-separated IDs), e.g. "123456,789012"
     _extra_admins_env = os.environ.get("ADMIN_IDS", "")
